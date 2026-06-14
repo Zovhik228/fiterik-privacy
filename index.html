@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Политика конфиденциальности — FITERIK</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg2: #f7f8f5;
+    --bg3: #eef2e8;
+    --border: #e2e8d8;
+    --accent: #3b6d11;
+    --accent2: #639922;
+    --accent3: #c0dd97;
+    --text: #1a1f14;
+    --text2: #4a5540;
+    --text3: #8a9980;
+    --radius: 12px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111612;
+      --bg2: #181d14;
+      --bg3: #1f2819;
+      --border: #2a3520;
+      --accent: #7ec950;
+      --accent2: #a3d96a;
+      --accent3: #2a3d18;
+      --text: #e8f0e0;
+      --text2: #a0b890;
+      --text3: #5a7050;
+    }
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  .page {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+  }
+
+  /* HEADER */
+  .header {
+    text-align: center;
+    padding: 48px 24px 40px;
+    margin-bottom: 32px;
+  }
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    text-decoration: none;
+  }
+  .logo-icon {
+    width: 44px;
+    height: 44px;
+    background: var(--accent);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+  }
+  .logo-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .header h1 {
+    font-size: 28px;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 8px;
+    line-height: 1.3;
+  }
+  .header .date {
+    font-size: 13px;
+    color: var(--text3);
+    margin-bottom: 20px;
+  }
+  .header .intro {
+    font-size: 14px;
+    color: var(--text2);
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.75;
+  }
+
+  /* OPERATOR */
+  .operator {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    margin-bottom: 24px;
+  }
+  .block-label {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--text3);
+    font-weight: 500;
+    margin-bottom: 14px;
+  }
+  .operator-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+    color: var(--text2);
+  }
+  .operator-row:last-child { border-bottom: none; }
+  .operator-row .icon {
+    width: 20px;
+    text-align: center;
+    color: var(--text3);
+    flex-shrink: 0;
+  }
+  .operator-row a { color: var(--accent2); text-decoration: none; }
+  .operator-row a:hover { text-decoration: underline; }
+  .operator-row strong { color: var(--text); font-weight: 500; }
+
+  /* NOTICE */
+  .notice {
+    background: var(--bg3);
+    border: 1px solid var(--accent3);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    margin-bottom: 32px;
+    font-size: 13px;
+    color: var(--text2);
+    line-height: 1.6;
+  }
+
+  /* SECTIONS */
+  .section {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    margin-bottom: 16px;
+  }
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    background: var(--bg2);
+    border-bottom: 1px solid var(--border);
+  }
+  .section-num {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--accent3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--accent);
+    flex-shrink: 0;
+  }
+  .section-title {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text);
+  }
+  .section-body {
+    padding: 20px 24px;
+  }
+  .section-body p {
+    font-size: 14px;
+    color: var(--text2);
+    line-height: 1.75;
+    margin-bottom: 12px;
+  }
+  .section-body p:last-child { margin-bottom: 0; }
+  .section-body p strong {
+    color: var(--text);
+    font-weight: 500;
+  }
+
+  /* LIST */
+  .item-list {
+    list-style: none;
+    padding: 0;
+  }
+  .item-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--bg2);
+    font-size: 14px;
+    color: var(--text2);
+    line-height: 1.6;
+  }
+  .item-list li:last-child { border-bottom: none; }
+  .item-list li::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent2);
+    margin-top: 8px;
+    flex-shrink: 0;
+  }
+
+  /* RIGHTS GRID */
+  .rights-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 4px;
+  }
+  @media (max-width: 480px) {
+    .rights-grid { grid-template-columns: 1fr; }
+  }
+  .right-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .right-card .right-icon {
+    font-size: 20px;
+    margin-bottom: 6px;
+    display: block;
+  }
+  .right-card .right-text {
+    font-size: 13px;
+    color: var(--text2);
+    line-height: 1.5;
+  }
+
+  /* CONTACT */
+  .contact {
+    background: var(--bg3);
+    border: 1px solid var(--accent3);
+    border-radius: var(--radius);
+    padding: 28px 24px;
+    text-align: center;
+    margin-top: 32px;
+    margin-bottom: 32px;
+  }
+  .contact .contact-icon {
+    font-size: 32px;
+    margin-bottom: 10px;
+    display: block;
+  }
+  .contact p {
+    font-size: 14px;
+    color: var(--text2);
+    margin-bottom: 14px;
+  }
+  .contact-link {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    transition: opacity .15s;
+  }
+  .contact-link:hover { opacity: .88; }
+
+  /* FOOTER */
+  footer {
+    text-align: center;
+    font-size: 12px;
+    color: var(--text3);
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+  }
+  footer a { color: var(--text3); text-decoration: none; }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="header">
+    <div class="logo">
+      <div class="logo-icon">🥗</div>
+      <span class="logo-name">Fiterik</span>
+    </div>
+    <h1>Политика конфиденциальности</h1>
+    <div class="date">Дата вступления в силу: 18 апреля 2026 г.</div>
+    <p class="intro">
+      Настоящая Политика определяет порядок сбора, хранения, использования и защиты
+      персональных данных пользователей мобильного приложения FITERIK.
+    </p>
+  </div>
+
+  <div class="operator">
+    <div class="block-label">Оператор персональных данных</div>
+    <div class="operator-row">
+      <span class="icon">👤</span>
+      <span>Самозанятый: <strong>Казарян Эрик Арутюнович</strong></span>
+    </div>
+    <div class="operator-row">
+      <span class="icon">📄</span>
+      <span>ИНН: <strong>523201279259</strong></span>
+    </div>
+    <div class="operator-row">
+      <span class="icon">✉️</span>
+      <a href="mailto:fiterikoficial@gmail.com">fiterikoficial@gmail.com</a>
+    </div>
+  </div>
+
+  <div class="notice">
+    Используя приложение, Пользователь подтверждает, что ознакомился с настоящей Политикой
+    и даёт согласие на обработку своих персональных данных в соответствии с её условиями.
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">1</div>
+      <div class="section-title">Перечень собираемых данных</div>
+    </div>
+    <div class="section-body">
+      <ul class="item-list">
+        <li>Адрес электронной почты — для регистрации и идентификации</li>
+        <li>Имя пользователя — если указано добровольно</li>
+        <li>Параметры тела: рост, вес, возраст, пол</li>
+        <li>Персональные цели (похудение, поддержание веса, набор массы)</li>
+        <li>Уровень физической активности</li>
+        <li>Данные о питании: приёмы пищи, продукты, КБЖУ</li>
+        <li>Изображения, загружаемые пользователем для анализа еды</li>
+        <li>Технические данные: модель устройства, версия операционной системы, идентификаторы сессии</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">2</div>
+      <div class="section-title">Цели обработки данных</div>
+    </div>
+    <div class="section-body">
+      <ul class="item-list">
+        <li>Обеспечение функционирования приложения</li>
+        <li>Расчёт калорийности и нутриентов</li>
+        <li>Персонализация рекомендаций по питанию</li>
+        <li>Ведение дневника питания</li>
+        <li>Улучшение качества сервиса и устранение ошибок</li>
+        <li>Рассмотрение обращений и запросов пользователей</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">3</div>
+      <div class="section-title">Хранение и защита данных</div>
+    </div>
+    <div class="section-body">
+      <p><strong>3.1.</strong> Данные хранятся в защищённой базе данных с применением разумных технических и организационных мер безопасности.</p>
+      <p><strong>3.2.</strong> Срок хранения данных: в течение всего времени использования приложения Пользователем и <strong>30 дней</strong> после удаления аккаунта.</p>
+      <p><strong>3.3.</strong> Пользователь понимает, что ни один способ передачи данных через интернет не является абсолютно защищённым, и принимает этот риск.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">4</div>
+      <div class="section-title">Передача данных третьим лицам</div>
+    </div>
+    <div class="section-body">
+      <p>Мы не передаём персональные данные третьим лицам, за исключением:</p>
+      <ul class="item-list">
+        <li>Случаев, прямо предусмотренных законодательством Российской Федерации</li>
+        <li>Технических подрядчиков (хостинг, облачные сервисы), привлекаемых исключительно для обеспечения работы приложения и обязанных соблюдать конфиденциальность</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">5</div>
+      <div class="section-title">Права пользователя</div>
+    </div>
+    <div class="section-body">
+      <p>В соответствии с Федеральным законом № 152-ФЗ «О персональных данных» Пользователь имеет право:</p>
+      <div class="rights-grid">
+        <div class="right-card">
+          <span class="right-icon">👁️</span>
+          <div class="right-text">Получить доступ к своим персональным данным</div>
+        </div>
+        <div class="right-card">
+          <span class="right-icon">✏️</span>
+          <div class="right-text">Потребовать исправления неточных или неполных данных</div>
+        </div>
+        <div class="right-card">
+          <span class="right-icon">🗑️</span>
+          <div class="right-text">Потребовать удаления своих данных и аккаунта</div>
+        </div>
+        <div class="right-card">
+          <span class="right-icon">↩️</span>
+          <div class="right-text">Отозвать согласие на обработку персональных данных</div>
+        </div>
+      </div>
+      <p style="margin-top:16px;font-size:13px;color:var(--text3)">
+        Для реализации прав направьте запрос на:
+        <a href="mailto:fiterikoficial@gmail.com" style="color:var(--accent2)">fiterikoficial@gmail.com</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">6</div>
+      <div class="section-title">Изменение политики</div>
+    </div>
+    <div class="section-body">
+      <p><strong>6.1.</strong> Оператор вправе вносить изменения в настоящую Политику в одностороннем порядке без предварительного уведомления.</p>
+      <p><strong>6.2.</strong> Актуальная версия Политики всегда доступна в приложении.</p>
+      <p><strong>6.3.</strong> Продолжение использования приложения после внесения изменений означает согласие Пользователя с обновлённой редакцией.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">7</div>
+      <div class="section-title">Контакты</div>
+    </div>
+    <div class="section-body">
+      <p>По всем вопросам, связанным с обработкой персональных данных, обращайтесь по электронной почте:</p>
+      <p><a href="mailto:fiterikoficial@gmail.com" style="color:var(--accent2);font-weight:500">fiterikoficial@gmail.com</a></p>
+    </div>
+  </div>
+
+  <div class="contact">
+    <span class="contact-icon">✉️</span>
+    <p>Есть вопросы по защите ваших данных?<br>Мы ответим в течение 3 рабочих дней.</p>
+    <a href="mailto:fiterikoficial@gmail.com" class="contact-link">Написать нам</a>
+  </div>
+
+  <footer>
+    <p>© 2026 FITERIK · Все права защищены</p>
+  </footer>
+
+</div>
+</body>
+</html>
